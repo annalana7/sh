@@ -1,9 +1,10 @@
+Fbi Shell
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Advanced File Manager</title>
+    <title>Fbi Shell</title>
     <style>
         body {
             background-color: #1e1e1e;
