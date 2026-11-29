@@ -4,7 +4,7 @@ Fbi Shell
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fbi Shell</title>
+    <title>~ Fbi Shell-v'.__FBI_VERSION__.'-'.__FBI_CODE_NAME__.' ~</title>
     <style>
         body {
             background-color: #1e1e1e;
